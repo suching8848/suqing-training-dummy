@@ -1,13 +1,21 @@
 {
   "publishedfileid": "3840189699",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840189699",
-  "version": "0.1.0-rc.2",
+  "version": "0.1.0-rc.2+b42.23.0",
   "mod_versions": {
     "SuQingTrainingDummy": "0.1.0-rc.2",
     "SuQingTrainingDummyViewpoint": "0.1.0-rc.2"
   },
-  "content_tree_sha256": "6ca3ef2a036b1bb0888cdd2df360943b850456f394eca7083f78c5f3fa25d404",
+  "content_tree_sha256": "135033b425c312200ff9f68d7e4222db0ea4342c73caba3882bfead921939cb9",
   "visibility": "public",
   "status": "verified_public",
-  "verified_at": "2026-11-18T23:29:15.440713+08:00"
+  "verified_at": "2026-11-18T23:29:15.440713+08:00",
+  "current_update_version": "0.1.0-rc.2+b42.23.0",
+  "current_publication": "publishing/42.23.0-3840189699.json",
+  "current_content_tree_sha256": "135033b425c312200ff9f68d7e4222db0ea4342c73caba3882bfead921939cb9",
+  "current_mod_versions": {
+    "SuQingTrainingDummy": "0.1.0-rc.2",
+    "SuQingTrainingDummyViewpoint": "0.1.0-rc.2"
+  },
+  "workshop_updated_at_bjt": "2026-12-15 00:19:27"
 }

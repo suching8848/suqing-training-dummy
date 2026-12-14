@@ -1,5 +1,17 @@
 # SuQing's Training Dummy
 
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3840189699 · 0.1.0-rc.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3840189699) · [SHA-256](publishing/42.23.0-3840189699.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Only the base dummy is updated. The Viewpoint extension remains on the previous branch.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 [简体中文](README.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3840189699)
 
 Build a training dummy in the vanilla building menu and use normal melee attacks to train six weapon skills. Valid hits award XP through the vanilla skill system. Targets Project Zomboid Build 42.22.2 single-player.

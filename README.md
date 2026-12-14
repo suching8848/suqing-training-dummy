@@ -1,6 +1,16 @@
 # 蘇清的训练假人
 
-[English](README.en.md) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3840189699)
+[简体中文](README.md) · [English](README.en.md)
+
+## B42.23.0 · 2026-12-15
+
+[3840189699 · 0.1.0-rc.2+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3840189699) · [SHA-256](publishing/42.23.0-3840189699.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。本次仅适配基础假人，Viewpoint 扩展仍限旧版。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+---
 
 在 Project Zomboid 的原版建造菜单造一只训练假人，用平时的攻击操作练习六类近战武器。有效命中将相应经验写入原版技能面板。面向 Build 42.22.2 单人模式。
 
